@@ -1,5 +1,5 @@
-# ObeyGummyWorms.github.io
-<p>Instructions for life:</p>
+ObeyGummyWorms.github.io
+#Instructions for life:
 
 <ul>
   <li>Eat</li>
