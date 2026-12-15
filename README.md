@@ -1,4 +1,3 @@
-ObeyGummyWorms.github.io
 #Instructions for life:
 
 <ul>
