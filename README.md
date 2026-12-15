@@ -1,1 +1,8 @@
 # ObeyGummyWorms.github.io
+<p>Instructions for life:</p>
+
+<ul>
+  <li>Eat</li>
+  <li>Sleep</li>
+  <li>Repeat</li>
+</ul>
